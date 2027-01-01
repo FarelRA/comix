@@ -3,7 +3,7 @@ module github.com/FarelRA/comix
 go 1.26
 
 require (
-	github.com/go-chi/chi/v5 v5.2.4
+	github.com/go-chi/chi/v5 v5.4.0
 	github.com/go-chi/cors v1.2.2
 	github.com/go-playground/validator/v10 v10.30.3
 	github.com/gofrs/flock v0.12.1
